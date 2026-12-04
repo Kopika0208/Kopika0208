@@ -182,6 +182,31 @@ LANGS = D.get("languages", [])[:5]
 REPOS = D.get("repos", [])
 LINKS = D.get("links", [])
 
+def featured():
+    """Repos for the Brightest stars cards.
+
+    data.json -> "featured": ["Repo-Name", ...] picks them by name, in that
+    order, up to six. Leave it empty and the top four by stars are used.
+    Names are matched case-insensitively; an unknown one is reported and
+    skipped rather than breaking the render.
+    """
+    wanted = D.get("featured") or []
+    by_name = {}
+    for r in REPOS:
+        by_name[(r.get("name") or "").lower()] = r
+    picked, missing = [], []
+    for n in wanted:
+        r = by_name.get((u"%s" % n).strip().lower())
+        if r is not None and r not in picked:
+            picked.append(r)
+        else:
+            missing.append(n)
+    if missing:
+        print("featured: not found in data.json -> %s" % ", ".join(missing))
+    return picked[:6] or REPOS[:4]
+
+CARDS = featured()
+
 # ----------------------------------------------------------------- galaxy ---
 def galaxy(T):
     W, H = 1000, 400
@@ -278,7 +303,7 @@ def donut(T, cx, cy, r, pct, arc, sw=7):
 
 def projects(T):
     W, CW, CH, GAP, PADX, TOP = 1000, 440, 180, 26, 38, 86
-    cards = REPOS[:4]
+    cards = CARDS
     rows = max(1, (len(cards)+1)//2)
     H = TOP + CH*rows + GAP*(rows-1) + 34
     p = [head(W,H), defs(T)]
@@ -306,8 +331,13 @@ def projects(T):
         for li, line in enumerate(wrap(pr.get("description",""), 40, 2)):
             p.append(text(x0+22, y0+86+li*16, line, 11, T["desc"], "400", MONO))
         p.append(donut(T, x0+CW-62, y0+88, 25, int(pr.get("pct",0)), ink(pr.get("color","#58a6ff"), T)))
+        # A repo with no topics set on GitHub would leave a blank band here,
+        # so fall back to its primary language rather than render an empty card.
+        chips = pr.get("topics", [])[:3]
+        if not chips and pr.get("language"):
+            chips = [pr["language"]]
         tx, limit = x0+22, x0+CW-22
-        for t in pr.get("topics", [])[:3]:
+        for t in chips:
             tw = len(t)*6.0 + 18
             if tx + tw > limit: break
             p.append('<rect x="%g" y="%g" width="%g" height="20" rx="5" fill="%s" stroke="%s" stroke-width="1"/>'
