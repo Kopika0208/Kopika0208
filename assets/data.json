@@ -4,9 +4,9 @@
   "repo_count": 16,
   "star_count": 6,
   "followers": 1,
-  "contributions": 77,
+  "contributions": 78,
   "longest_streak": 3,
-  "generated": "2026-12-04T16:09:09Z",
+  "generated": "2026-12-04T16:09:53Z",
   "languages": [
     {
       "name": "Jupyter Notebook",
@@ -46,6 +46,7 @@
       ],
       "pct": 55,
       "color": "#3572A5",
+      "language": "Python",
       "updated": "updated 1y ago"
     },
     {
@@ -59,6 +60,7 @@
       ],
       "pct": 60,
       "color": "#3572A5",
+      "language": "Python",
       "updated": "updated 1y ago"
     },
     {
@@ -72,6 +74,7 @@
       ],
       "pct": 100,
       "color": "#3572A5",
+      "language": "Python",
       "updated": "updated 1y ago"
     },
     {
@@ -81,6 +84,7 @@
       "topics": [],
       "pct": 100,
       "color": "#3572A5",
+      "language": "Python",
       "updated": "updated 9mo ago"
     },
     {
@@ -90,6 +94,7 @@
       "topics": [],
       "pct": 91,
       "color": "#DA5B0B",
+      "language": "Jupyter Notebook",
       "updated": "updated 1y ago"
     },
     {
@@ -99,6 +104,7 @@
       "topics": [],
       "pct": 100,
       "color": "#DA5B0B",
+      "language": "Jupyter Notebook",
       "updated": "updated 1y ago"
     },
     {
@@ -108,7 +114,106 @@
       "topics": [],
       "pct": 100,
       "color": "#3572A5",
+      "language": "Python",
       "updated": "updated 1y ago"
+    },
+    {
+      "name": "Kopika0208",
+      "description": "",
+      "stars": 0,
+      "topics": [],
+      "pct": 100,
+      "color": "#3572A5",
+      "language": "Python",
+      "updated": "updated today"
+    },
+    {
+      "name": "LLM-Based-Multi-Agent-Customer-Support-System",
+      "description": "",
+      "stars": 0,
+      "topics": [],
+      "pct": 100,
+      "color": "#3572A5",
+      "language": "Python",
+      "updated": "updated 1y ago"
+    },
+    {
+      "name": "MeetMate-AI-Meeting-Assistant",
+      "description": "MeetMate is an AI-powered virtual meeting assistant that lets users quickly generate detailed summaries and documents about their meetings. Just upload the meeting recording, and along with the meeting Minutes, MeetMate also provides a full audio transcript and automatically schedules follow-up meetings in the user's Google Calendar.",
+      "stars": 0,
+      "topics": [],
+      "pct": 73,
+      "color": "#3572A5",
+      "language": "Python",
+      "updated": "updated 1y ago"
+    },
+    {
+      "name": "Multi-Class-Abnormality-Detection-in-Video-Capsule-Endoscopy-Images",
+      "description": "Video capsule endoscopy (VCE) is an important innovation for gastroenterology and enables minimally invasive GI investigations. But VCE creates enormous amounts of data. The proposed model uses CNN architecture and ensemble learning to address this issue. And also used XAI methods like SHAP, LIME, Grad-CAM for explaining the model.",
+      "stars": 0,
+      "topics": [
+        "convolutional-neural-network",
+        "ensemble-model",
+        "gastroenterology"
+      ],
+      "pct": 100,
+      "color": "#DA5B0B",
+      "language": "Jupyter Notebook",
+      "updated": "updated 1y ago"
+    },
+    {
+      "name": "Portfolio",
+      "description": "",
+      "stars": 0,
+      "topics": [],
+      "pct": 100,
+      "color": "#e34c26",
+      "language": "HTML",
+      "updated": "updated 4mo ago"
+    },
+    {
+      "name": "Pothole-Detection",
+      "description": "Pothole detection using Canny edge and contour detection in OpenCV. Processes vehicle camera images to alert drivers and update city systems. Future plans include sensor integration and machine learning.",
+      "stars": 0,
+      "topics": [
+        "canny-edge-detection",
+        "hough-transformation",
+        "opencv-python"
+      ],
+      "pct": 100,
+      "color": "#3572A5",
+      "language": "Python",
+      "updated": "updated 2y ago"
+    },
+    {
+      "name": "RepoMind",
+      "description": "",
+      "stars": 0,
+      "topics": [],
+      "pct": 93,
+      "color": "#3572A5",
+      "language": "Python",
+      "updated": "updated 7mo ago"
+    },
+    {
+      "name": "Song-Recommendation-using-Emotion-Detection",
+      "description": "This project focuses on suggesting songs by interpreting live facial recognition data and leveraging the Spotify API.",
+      "stars": 0,
+      "topics": [],
+      "pct": 66,
+      "color": "#3572A5",
+      "language": "Python",
+      "updated": "updated 2y ago"
+    },
+    {
+      "name": "Web-development",
+      "description": "",
+      "stars": 0,
+      "topics": [],
+      "pct": 74,
+      "color": "#f1e05a",
+      "language": "JavaScript",
+      "updated": "updated 2y ago"
     }
   ],
   "links": [
@@ -127,5 +232,6 @@
       "handle": "kopika0208@gmail.com",
       "url": "mailto:kopika0208@gmail.com"
     }
-  ]
+  ],
+  "featured": []
 }

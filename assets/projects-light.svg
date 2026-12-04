@@ -89,6 +89,8 @@
 <text x="526" y="378" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#59636e"></text>
 <text x="526" y="394" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#59636e"></text>
 <circle cx="882" cy="380" r="25" stroke="#eaeef2" stroke-width="7" fill="none"/><circle cx="882" cy="380" r="25" stroke="#3572a5" stroke-width="7" fill="none"/><text x="882" y="384.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1f2328" text-anchor="middle">100%</text>
+<rect x="526" y="410" width="54" height="20" rx="5" fill="#ddf4ff" stroke="#b6e3ff" stroke-width="1"/>
+<text x="553" y="424" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" fill="#0969da" text-anchor="middle">Python</text>
 <text x="526" y="454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#9a6700">★ 0</text>
 <text x="562" y="454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#6e7781">updated 9mo ago</text>
 </svg>
