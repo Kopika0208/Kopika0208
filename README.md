@@ -1,7 +1,3 @@
-<h1 align="center">Kopika Muralidharan</h1>
-
-<hr>
-
 <p align="center">AI / ML engineer · B.Tech CS (AI &amp; ML)</p>
 
 <p align="center">
