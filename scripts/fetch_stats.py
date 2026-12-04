@@ -94,7 +94,7 @@ def main():
                  for n, s in sorted(totals.items(), key=lambda kv: -kv[1])][:5]
 
     out_repos = []
-    for r in sorted(repos, key=lambda r: (-r["stargazerCount"], r["name"]))[:7]:
+    for r in sorted(repos, key=lambda r: (-r["stargazerCount"], r["name"])):
         size = r["languages"]["totalSize"] or 0
         edges = r["languages"]["edges"]
         pct = int(round(100.0*edges[0]["size"]/size)) if (edges and size) else 100
@@ -106,6 +106,7 @@ def main():
             "topics": [t["topic"]["name"] for t in r["repositoryTopics"]["nodes"]][:3],
             "pct": pct,
             "color": prim.get("color") or "#58a6ff",
+            "language": prim.get("name") or "",
             "updated": ago(r["pushedAt"]),
         })
 
@@ -123,18 +124,21 @@ def main():
         "repos": out_repos,
     }
 
-    # Links are yours to curate, so they survive every refresh.
+    # `links` and `featured` are yours to curate, so they survive every refresh.
     try:
         with io.open(OUT, encoding="utf-8") as f:
-            data["links"] = json.load(f).get("links", [])
+            prev = json.load(f)
+        data["links"] = prev.get("links", [])
+        data["featured"] = prev.get("featured", [])
     except Exception:
         data["links"] = [{"label": "GitHub", "handle": "@" + u["login"],
                           "url": "https://github.com/" + u["login"]}]
+        data["featured"] = []
 
     with io.open(OUT, "w", encoding="utf-8") as f:
         f.write(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
-    print("wrote %s  (%d repos, %d stars, %d contributions, streak %d)"
-          % (OUT, data["repo_count"], data["star_count"],
+    print("wrote %s  (%d repos listed, %d public, %d stars, %d contributions, streak %d)"
+          % (OUT, len(out_repos), data["repo_count"], data["star_count"],
              data["contributions"], data["longest_streak"]))
 
 if __name__ == "__main__":
