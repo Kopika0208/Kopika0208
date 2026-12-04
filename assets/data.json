@@ -4,9 +4,9 @@
   "repo_count": 16,
   "star_count": 6,
   "followers": 1,
-  "contributions": 75,
+  "contributions": 77,
   "longest_streak": 3,
-  "generated": "2026-12-04T15:49:48Z",
+  "generated": "2026-12-04T16:09:09Z",
   "languages": [
     {
       "name": "Jupyter Notebook",
@@ -46,8 +46,7 @@
       ],
       "pct": 55,
       "color": "#3572A5",
-      "updated": "updated 1y ago",
-      "language": "Python"
+      "updated": "updated 1y ago"
     },
     {
       "name": "Agentic-AI-Projects",
@@ -60,8 +59,7 @@
       ],
       "pct": 60,
       "color": "#3572A5",
-      "updated": "updated 1y ago",
-      "language": "Python"
+      "updated": "updated 1y ago"
     },
     {
       "name": "AI-Coding-Assistant",
@@ -74,8 +72,7 @@
       ],
       "pct": 100,
       "color": "#3572A5",
-      "updated": "updated 1y ago",
-      "language": "Python"
+      "updated": "updated 1y ago"
     },
     {
       "name": "ClaraAI_Kopika_22BAI1109",
@@ -84,8 +81,7 @@
       "topics": [],
       "pct": 100,
       "color": "#3572A5",
-      "updated": "updated 9mo ago",
-      "language": "Python"
+      "updated": "updated 9mo ago"
     },
     {
       "name": "EVXpert---EV-Companion",
@@ -94,8 +90,7 @@
       "topics": [],
       "pct": 91,
       "color": "#DA5B0B",
-      "updated": "updated 1y ago",
-      "language": "Jupyter Notebook"
+      "updated": "updated 1y ago"
     },
     {
       "name": "Explainable_AI_Based_Network_Intrusion_Detection",
@@ -104,8 +99,7 @@
       "topics": [],
       "pct": 100,
       "color": "#DA5B0B",
-      "updated": "updated 1y ago",
-      "language": "Jupyter Notebook"
+      "updated": "updated 1y ago"
     },
     {
       "name": "InSightAI-XAI-Dashboard",
@@ -114,8 +108,7 @@
       "topics": [],
       "pct": 100,
       "color": "#3572A5",
-      "updated": "updated 1y ago",
-      "language": "Python"
+      "updated": "updated 1y ago"
     }
   ],
   "links": [
@@ -134,11 +127,5 @@
       "handle": "kopika0208@gmail.com",
       "url": "mailto:kopika0208@gmail.com"
     }
-  ],
-  "featured": [
-    "AskLegal.ai-AI-Legal-Assistant",
-    "Agentic-AI-Projects",
-    "EVXpert---EV-Companion",
-    "Explainable_AI_Based_Network_Intrusion_Detection"
   ]
 }
