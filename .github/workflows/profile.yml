@@ -1,0 +1,65 @@
+name: Refresh profile panels
+
+on:
+  schedule:
+    - cron: "17 3 * * *"      # daily, 03:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "assets/generate.py"
+      - "scripts/fetch_stats.py"
+      - ".github/workflows/profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-panels
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Report which token is in use
+        env:
+          HAS_PAT: ${{ secrets.GH_PAT != '' }}
+        run: |
+          if [ "$HAS_PAT" = "true" ]; then
+            echo "Using GH_PAT (full contribution calendar)." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::GH_PAT is not set - falling back to GITHUB_TOKEN. Contribution counts may come back as 0. See SETUP.md to add one."
+            echo "Using the built-in GITHUB_TOKEN. See SETUP.md to add a GH_PAT." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Fetch stats from the GitHub API
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: python scripts/fetch_stats.py
+
+      - name: Show what was fetched
+        run: |
+          python -c "import json,io; d=json.load(io.open('assets/data.json',encoding='utf-8')); print('repos=%s stars=%s contributions=%s streak=%s followers=%s' % (d['repo_count'],d['star_count'],d['contributions'],d['longest_streak'],d['followers']))" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Render the SVG panels
+        run: python assets/generate.py assets
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets README.md
+          if git diff --staged --quiet; then
+            echo "No change."
+          else
+            git commit -m "chore: refresh profile panels"
+            git push
+          fi
