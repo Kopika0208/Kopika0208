@@ -348,26 +348,34 @@
 <text x="44" y="98" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="29" font-weight="800" fill="#0969da">@Kopika0208</text>
 <text x="44" y="124" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#59636e">6 stars · 16 repositories</text>
 <text x="44" y="146" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#6e7781">Each star is a repository, sized by its stars.</text>
-<circle class="halo" cx="548" cy="150" r="23.8" fill="#e5484d" fill-opacity="0.12"/>
-<circle cx="548" cy="150" r="8.5" fill="#e5484d" filter="url(#glow)"/>
+<circle class="halo" cx="548" cy="150" r="23.8" fill="#3572a5" fill-opacity="0.12"/>
+<circle cx="548" cy="150" r="8.5" fill="#3572a5" filter="url(#glow)"/>
 <text x="531" y="154" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="end">★ 5</text>
 <text x="505.2" y="154" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="end">AskLegal.ai-AI-Legal…</text>
-<circle class="halo" cx="452" cy="232" r="17.1445" fill="#c25911" fill-opacity="0.12"/>
-<circle cx="452" cy="232" r="6.12302" fill="#c25911" filter="url(#glow)"/>
+<circle class="halo" cx="452" cy="232" r="17.1445" fill="#3572a5" fill-opacity="0.12"/>
+<circle cx="452" cy="232" r="6.12302" fill="#3572a5" filter="url(#glow)"/>
 <text x="435" y="236" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="end">★ 1</text>
 <text x="409.2" y="236" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="end">Agentic-AI-Projects</text>
-<circle class="halo" cx="556" cy="292" r="11.76" fill="#c25911" fill-opacity="0.12"/>
-<circle cx="556" cy="292" r="4.2" fill="#c25911" filter="url(#glow)"/>
+<circle class="halo" cx="556" cy="292" r="11.76" fill="#3572a5" fill-opacity="0.12"/>
+<circle cx="556" cy="292" r="4.2" fill="#3572a5" filter="url(#glow)"/>
 <text x="539" y="296" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="end">★ 0</text>
-<text x="513.2" y="296" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="end">Multi-Class-Abnormal…</text>
-<circle class="halo" cx="676" cy="120" r="11.76" fill="#4481c6" fill-opacity="0.12"/>
-<circle cx="676" cy="120" r="4.2" fill="#4481c6" filter="url(#glow)"/>
-<text x="694" y="124" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">AI-Coding-Assistant</text>
-<text x="822.7" y="124" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e">★ 0</text>
-<circle class="halo" cx="690" cy="196" r="11.76" fill="#3572a5" fill-opacity="0.12"/>
-<circle cx="690" cy="196" r="4.2" fill="#3572a5" filter="url(#glow)"/>
-<text x="708" y="200" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">MeetMate-AI-Meeting-…</text>
+<text x="513.2" y="296" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="end">AI-Coding-Assistant</text>
+<circle class="halo" cx="676" cy="120" r="11.76" fill="#3572a5" fill-opacity="0.12"/>
+<circle cx="676" cy="120" r="4.2" fill="#3572a5" filter="url(#glow)"/>
+<text x="694" y="124" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">ClaraAI_Kopika_22BAI…</text>
+<text x="835.3" y="124" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e">★ 0</text>
+<circle class="halo" cx="690" cy="196" r="11.76" fill="#da5b0b" fill-opacity="0.12"/>
+<circle cx="690" cy="196" r="4.2" fill="#da5b0b" filter="url(#glow)"/>
+<text x="708" y="200" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">EVXpert---EV-Compani…</text>
 <text x="849.3" y="200" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e">★ 0</text>
+<circle class="halo" cx="706" cy="268" r="11.76" fill="#da5b0b" fill-opacity="0.12"/>
+<circle cx="706" cy="268" r="4.2" fill="#da5b0b" filter="url(#glow)"/>
+<text x="724" y="272" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">Explainable_AI_Based…</text>
+<text x="865.3" y="272" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e">★ 0</text>
+<circle class="halo" cx="838" cy="154" r="11.76" fill="#3572a5" fill-opacity="0.12"/>
+<circle cx="838" cy="154" r="4.2" fill="#3572a5" filter="url(#glow)"/>
+<text x="856" y="158" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">InSightAI-XAI-Dashbo…</text>
+<text x="997.3" y="158" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e">★ 0</text>
 <text x="44" y="274" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#0969da" letter-spacing="3.2">ARMS</text>
 <circle cx="50" cy="296" r="4.5" fill="#DA5B0B"/>
 <text x="64" y="300" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">Jupyter Notebook</text>
