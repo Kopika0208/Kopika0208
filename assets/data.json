@@ -1,0 +1,44 @@
+{
+  "login": "Kopika0208",
+  "handle": "@Kopika0208",
+  "repo_count": 16,
+  "star_count": 6,
+  "followers": 1,
+  "contributions": 67,
+  "longest_streak": 3,
+  "generated": "",
+  "languages": [
+    {"name": "Jupyter Notebook", "pct": 94, "color": "#DA5B0B"},
+    {"name": "Python", "pct": 4, "color": "#3572A5"},
+    {"name": "JavaScript", "pct": 1, "color": "#f1e05a"},
+    {"name": "TypeScript", "pct": 0, "color": "#3178c6"},
+    {"name": "HTML", "pct": 0, "color": "#e34c26"}
+  ],
+  "repos": [
+    {"name": "AskLegal.ai-AI-Legal-Assistant",
+     "description": "An AI-powered legal assistant designed to assist with legal queries using a fine-tuned model.",
+     "stars": 5, "topics": ["flask", "gemini-api", "inlegalbert"],
+     "pct": 55, "color": "#e5484d", "updated": "updated 1y ago"},
+    {"name": "Agentic-AI-Projects",
+     "description": "This repository contains a collection of hands-on mini agentic AI projects.",
+     "stars": 1, "topics": ["agentic-ai", "gemini-api", "groq-api"],
+     "pct": 60, "color": "#f97316", "updated": "updated 1y ago"},
+    {"name": "Multi-Class-Abnormality-Detection-in-Video-Capsule-Endoscopy",
+     "description": "Video capsule endoscopy (VCE) is an important innovation for gastroenterology diagnostics.",
+     "stars": 0, "topics": ["convolutional-neural-network", "ensemble-model", "gastroenterology"],
+     "pct": 100, "color": "#f97316", "updated": "updated 1y ago"},
+    {"name": "AI-Coding-Assistant",
+     "description": "An intelligent assistant that makes programming easier by providing real-time help.",
+     "stars": 0, "topics": ["chatbot", "generative-ai", "langchain"],
+     "pct": 100, "color": "#58a6ff", "updated": "updated 1y ago"},
+    {"name": "MeetMate-AI-Meeting-Assistant",
+     "description": "An AI meeting assistant that records, transcribes and summarises meetings.",
+     "stars": 0, "topics": ["speech-to-text", "summarization"],
+     "pct": 100, "color": "#3572A5", "updated": "updated 1y ago"}
+  ],
+  "links": [
+    {"label": "GitHub", "handle": "@Kopika0208", "url": "https://github.com/Kopika0208"},
+    {"label": "LinkedIn", "handle": "kopika-m", "url": "https://www.linkedin.com/in/kopika-m-7b8857279/"},
+    {"label": "Email", "handle": "kopika0208@gmail.com", "url": "mailto:kopika0208@gmail.com"}
+  ]
+}

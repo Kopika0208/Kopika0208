@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" fill="none" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="293" viewBox="0 0 1000 293" fill="none" role="img">
 
 <defs>
   <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
@@ -22,28 +22,28 @@
   </filter>
 </defs>
 
-<rect width="1000" height="300" rx="20" fill="#070b18"/>
-<rect x="1" y="1" width="998" height="298" rx="20" fill="url(#card)" stroke="url(#edge)" stroke-width="1.4"/>
-<rect x="30" y="30" width="940" height="240" rx="14" fill="#0a0e20" stroke="#222c5c" stroke-width="1.2"/>
+<rect width="1000" height="293" rx="20" fill="#070b18"/>
+<rect x="1" y="1" width="998" height="291" rx="20" fill="url(#card)" stroke="url(#edge)" stroke-width="1.4"/>
+<rect x="30" y="30" width="940" height="233" rx="14" fill="#0a0e20" stroke="#222c5c" stroke-width="1.2"/>
 <text x="58" y="74" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#ffffff">Language Stack</text>
 <text x="58" y="96" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#6f8dff">Repository-weighted technologies</text>
 <text x="904" y="74" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="600" fill="#7f9bff" text-anchor="end">&gt; stack.scan</text>
 <rect x="914" y="66" width="9" height="2.4" fill="#8da4ff"/>
-<circle cx="64" cy="112" r="4.6" fill="#f97316"/>
+<circle cx="64" cy="112" r="4.6" fill="#DA5B0B"/>
 <text x="80" y="116.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#e6ecff">Jupyter Notebook</text>
-<text x="342" y="116.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#f97316" text-anchor="end">94%</text>
+<text x="342" y="116.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#DA5B0B" text-anchor="end">94%</text>
 <rect x="370" y="106.5" width="500" height="11" rx="5.5" fill="#2a3152"/>
-<rect x="370" y="106.5" width="470" height="11" rx="5.5" fill="#f97316"/>
-<circle cx="64" cy="143" r="4.6" fill="#58a6ff"/>
+<rect x="370" y="106.5" width="470" height="11" rx="5.5" fill="#DA5B0B"/>
+<circle cx="64" cy="143" r="4.6" fill="#3572A5"/>
 <text x="80" y="147.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#e6ecff">Python</text>
-<text x="342" y="147.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#58a6ff" text-anchor="end">4%</text>
+<text x="342" y="147.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#3572A5" text-anchor="end">4%</text>
 <rect x="370" y="137.5" width="500" height="11" rx="5.5" fill="#2a3152"/>
-<rect x="370" y="137.5" width="26" height="11" rx="5.5" fill="#58a6ff"/>
-<circle cx="64" cy="174" r="4.6" fill="#eab308"/>
+<rect x="370" y="137.5" width="26" height="11" rx="5.5" fill="#3572A5"/>
+<circle cx="64" cy="174" r="4.6" fill="#f1e05a"/>
 <text x="80" y="178.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#e6ecff">JavaScript</text>
-<text x="342" y="178.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#eab308" text-anchor="end">1%</text>
+<text x="342" y="178.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#f1e05a" text-anchor="end">1%</text>
 <rect x="370" y="168.5" width="500" height="11" rx="5.5" fill="#2a3152"/>
-<rect x="370" y="168.5" width="26" height="11" rx="5.5" fill="#eab308"/>
+<rect x="370" y="168.5" width="26" height="11" rx="5.5" fill="#f1e05a"/>
 <circle cx="64" cy="205" r="4.6" fill="#3178c6"/>
 <text x="80" y="209.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#e6ecff">TypeScript</text>
 <text x="342" y="209.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#3178c6" text-anchor="end">0%</text>
