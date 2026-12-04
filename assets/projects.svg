@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="506" viewBox="0 0 1000 506" fill="none" role="img">
+
+<defs>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0c1026"/>
+    <stop offset="55%" stop-color="#090d1c"/>
+    <stop offset="100%" stop-color="#120d22"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#3b4bb0" stop-opacity="0.95"/>
+    <stop offset="45%" stop-color="#2a3570" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#6b4bb0" stop-opacity="0.85"/>
+  </linearGradient>
+  <radialGradient id="core" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+    <stop offset="35%" stop-color="#a9c0ff" stop-opacity="0.45"/>
+    <stop offset="100%" stop-color="#4d6bd8" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="3" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+<rect width="1000" height="506" rx="20" fill="#070b18"/>
+<rect x="1" y="1" width="998" height="504" rx="20" fill="url(#card)" stroke="url(#edge)" stroke-width="1.4"/>
+<text x="38" y="46" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="700" fill="#9fb3ff" letter-spacing="1.6">PROJECTS.LIST</text>
+<text x="188" y="46" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#5d6c9e">./projects.sh --all</text>
+<text x="962" y="46" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#6f7fb3" text-anchor="end">4 projects</text>
+<rect x="38" y="86" width="440" height="180" rx="14" fill="#0a0e20" stroke="#263166" stroke-width="1.2"/>
+<line x1="38" y1="120" x2="478" y2="120" stroke="#1d2650" stroke-width="1"/>
+<circle cx="54" cy="106" r="2.4" fill="#4d5c96"/>
+<text x="64" y="110" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" fill="#8795c6">Multi-Class-Abnormality-Detection-in-V</text>
+<circle cx="460" cy="106" r="3.6" fill="none" stroke="#3b4a86" stroke-width="1.4"/>
+<text x="60" y="148" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="16.5" font-weight="800" fill="#ffffff">Multi-Class-Abnormality…</text>
+<rect x="298.8" y="146" width="8" height="2.4" fill="#8da4ff"/>
+<text x="60" y="172" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#8d9cc4">Video capsule endoscopy (VCE) is an</text>
+<text x="60" y="188" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#8d9cc4">important innovation for gastroentero…</text>
+<circle cx="416" cy="174" r="25" stroke="#2b2340" stroke-width="7" fill="none"/><circle cx="416" cy="174" r="25" stroke="#f97316" stroke-width="7" fill="none"/><text x="416" y="178.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">100%</text>
+<rect x="60" y="204" width="186" height="20" rx="5" fill="#141b3a" stroke="#2a3568" stroke-width="1"/>
+<text x="153" y="218" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" fill="#8ca0e0" text-anchor="middle">convolutional-neural-network</text>
+<rect x="253" y="204" width="102" height="20" rx="5" fill="#141b3a" stroke="#2a3568" stroke-width="1"/>
+<text x="304" y="218" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" fill="#8ca0e0" text-anchor="middle">ensemble-model</text>
+<rect x="362" y="204" width="114" height="20" rx="5" fill="#141b3a" stroke="#2a3568" stroke-width="1"/>
+<text x="419" y="218" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" fill="#8ca0e0" text-anchor="middle">gastroenterology</text>
+<text x="60" y="248" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#e3b341">★ 0</text>
+<text x="96" y="248" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#64729f">updated 1y ago</text>
+<rect x="504" y="86" width="440" height="180" rx="14" fill="#0a0e20" stroke="#263166" stroke-width="1.2"/>
+<line x1="504" y1="120" x2="944" y2="120" stroke="#1d2650" stroke-width="1"/>
+<circle cx="520" cy="106" r="2.4" fill="#4d5c96"/>
+<text x="530" y="110" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" fill="#8795c6">AskLegal.ai-AI-Legal-Assistant</text>
+<circle cx="926" cy="106" r="3.6" fill="none" stroke="#3b4a86" stroke-width="1.4"/>
+<text x="526" y="148" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="16.5" font-weight="800" fill="#ffffff">AskLegal.ai-AI-Legal-As…</text>
+<rect x="764.8" y="146" width="8" height="2.4" fill="#8da4ff"/>
+<text x="526" y="172" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#8d9cc4">An AI-powered legal assistant designed</text>
+<text x="526" y="188" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#8d9cc4">to assist with legal queries using a…</text>
+<circle cx="882" cy="174" r="25" stroke="#1f3a63" stroke-width="7" fill="none"/><circle cx="882" cy="174" r="25" stroke="#e5484d" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="86.39 157.08" transform="rotate(-90 882 174)"/><text x="882" y="178.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">55%</text>
+<rect x="526" y="204" width="48" height="20" rx="5" fill="#141b3a" stroke="#2a3568" stroke-width="1"/>
+<text x="550" y="218" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" fill="#8ca0e0" text-anchor="middle">flask</text>
+<rect x="581" y="204" width="78" height="20" rx="5" fill="#141b3a" stroke="#2a3568" stroke-width="1"/>
+<text x="620" y="218" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" fill="#8ca0e0" text-anchor="middle">gemini-api</text>
+<rect x="666" y="204" width="84" height="20" rx="5" fill="#141b3a" stroke="#2a3568" stroke-width="1"/>
+<text x="708" y="218" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" fill="#8ca0e0" text-anchor="middle">inlegalbert</text>
+<text x="526" y="248" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#e3b341">★ 5</text>
+<text x="562" y="248" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#64729f">updated 1y ago</text>
+<rect x="38" y="292" width="440" height="180" rx="14" fill="#0a0e20" stroke="#263166" stroke-width="1.2"/>
+<line x1="38" y1="326" x2="478" y2="326" stroke="#1d2650" stroke-width="1"/>
+<circle cx="54" cy="312" r="2.4" fill="#4d5c96"/>
+<text x="64" y="316" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" fill="#8795c6">Agentic-AI-Projects</text>
+<circle cx="460" cy="312" r="3.6" fill="none" stroke="#3b4a86" stroke-width="1.4"/>
+<text x="60" y="354" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="16.5" font-weight="800" fill="#ffffff">Agentic-AI-Projects</text>
+<rect x="250.3" y="352" width="8" height="2.4" fill="#8da4ff"/>
+<text x="60" y="378" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#8d9cc4">This repository contains a collection</text>
+<text x="60" y="394" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#8d9cc4">of hands-on mini agentic AI projects…</text>
+<circle cx="416" cy="380" r="25" stroke="#1f3a63" stroke-width="7" fill="none"/><circle cx="416" cy="380" r="25" stroke="#f97316" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="94.25 157.08" transform="rotate(-90 416 380)"/><text x="416" y="384.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">60%</text>
+<rect x="60" y="410" width="78" height="20" rx="5" fill="#141b3a" stroke="#2a3568" stroke-width="1"/>
+<text x="99" y="424" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" fill="#8ca0e0" text-anchor="middle">agentic-ai</text>
+<rect x="145" y="410" width="78" height="20" rx="5" fill="#141b3a" stroke="#2a3568" stroke-width="1"/>
+<text x="184" y="424" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" fill="#8ca0e0" text-anchor="middle">gemini-api</text>
+<rect x="230" y="410" width="66" height="20" rx="5" fill="#141b3a" stroke="#2a3568" stroke-width="1"/>
+<text x="263" y="424" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" fill="#8ca0e0" text-anchor="middle">groq-api</text>
+<text x="60" y="454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#e3b341">★ 1</text>
+<text x="96" y="454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#64729f">updated 1y ago</text>
+<rect x="504" y="292" width="440" height="180" rx="14" fill="#0a0e20" stroke="#263166" stroke-width="1.2"/>
+<line x1="504" y1="326" x2="944" y2="326" stroke="#1d2650" stroke-width="1"/>
+<circle cx="520" cy="312" r="2.4" fill="#4d5c96"/>
+<text x="530" y="316" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" fill="#8795c6">AI-Coding-Assistant</text>
+<circle cx="926" cy="312" r="3.6" fill="none" stroke="#3b4a86" stroke-width="1.4"/>
+<text x="526" y="354" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="16.5" font-weight="800" fill="#ffffff">AI-Coding-Assistant</text>
+<rect x="716.3" y="352" width="8" height="2.4" fill="#8da4ff"/>
+<text x="526" y="378" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#8d9cc4">An intelligent assistant that makes</text>
+<text x="526" y="394" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#8d9cc4">programming easier by providing real-…</text>
+<circle cx="882" cy="380" r="25" stroke="#1f3a63" stroke-width="7" fill="none"/><circle cx="882" cy="380" r="25" stroke="#58a6ff" stroke-width="7" fill="none"/><text x="882" y="384.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">100%</text>
+<rect x="526" y="410" width="60" height="20" rx="5" fill="#141b3a" stroke="#2a3568" stroke-width="1"/>
+<text x="556" y="424" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" fill="#8ca0e0" text-anchor="middle">chatbot</text>
+<rect x="593" y="410" width="96" height="20" rx="5" fill="#141b3a" stroke="#2a3568" stroke-width="1"/>
+<text x="641" y="424" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" fill="#8ca0e0" text-anchor="middle">generative-ai</text>
+<rect x="696" y="410" width="72" height="20" rx="5" fill="#141b3a" stroke="#2a3568" stroke-width="1"/>
+<text x="732" y="424" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" fill="#8ca0e0" text-anchor="middle">langchain</text>
+<text x="526" y="454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#e3b341">★ 0</text>
+<text x="562" y="454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#64729f">updated 1y ago</text>
+</svg>
