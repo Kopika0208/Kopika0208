@@ -8,7 +8,7 @@
 
 <p align="center">
 <!--STATS:START-->
-  <b>16</b> public repositories, <b>6</b> stars, <b>80</b> contributions in the last year, a longest streak of <b>3</b> days and <b>1</b> followers.
+  <b>16</b> public repositories, <b>6</b> stars, <b>78</b> contributions in the last year, a longest streak of <b>3</b> days and <b>1</b> followers.
 <!--STATS:END-->
 </p>
 
